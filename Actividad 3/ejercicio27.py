@@ -6,4 +6,5 @@ if respuesta.isnumeric()==False:
     else:
         print("Es minúscula")
 else:
+    
     print("El valor introducido no es una letra")
